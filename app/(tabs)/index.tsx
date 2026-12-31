@@ -20,6 +20,13 @@ import {
 } from '../../lib/offlineQueue';
 import { getPlanForYear, calculateStreak } from '../../data/readingPlan';
 
+// Only replace the clock when the calendar day changes; a new Date every time
+// would re-create loadDay and re-trigger the focus effect in an endless loop.
+function nextClock(prev: Date): Date {
+  const now = new Date();
+  return now.toDateString() === prev.toDateString() ? prev : now;
+}
+
 export default function TodayScreen() {
   const [clock, setClock] = useState(() => new Date());
   const [useYesterday, setUseYesterday] = useState(false);
@@ -28,7 +35,7 @@ export default function TodayScreen() {
   useEffect(() => {
     const sub = AppState.addEventListener('change', (state) => {
       if (state === 'active') {
-        setClock(new Date());
+        setClock(nextClock);
       }
     });
     return () => sub.remove();
@@ -100,7 +107,7 @@ export default function TodayScreen() {
 
   useFocusEffect(
     useCallback(() => {
-      setClock(new Date());
+      setClock(nextClock);
       loadDay();
     }, [loadDay])
   );

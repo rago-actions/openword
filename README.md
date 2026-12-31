@@ -2,6 +2,18 @@
 
 Built with **React Native (Expo)** and **Supabase**.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/signin.png" width="200" alt="Sign-in screen" />
+  <img src="docs/screenshots/today.png" width="200" alt="Today's reading" />
+  <img src="docs/screenshots/carecell.png" width="200" alt="Carecell group" />
+  <img src="docs/screenshots/plan.png" width="200" alt="Yearly reading plan" />
+</p>
+
+<sub>Previews rendered with sample data; names are fictional.</sub>
+
+
 ## What's New in v4
 - **1024×1024 App Icons & Native Splash Screen Configured:** Includes `assets/images/icon.png` (opaque 1024×1024 PNG for iOS App Store), `assets/images/adaptive-icon.png` (transparent 1024×1024 PNG for Android), and `assets/images/splash-icon.png` wired into `app.json` via `expo-splash-screen`.
 - **Carecell Leader Tools (`carecell.tsx` + `schema.sql`):**
