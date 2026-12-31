@@ -13,6 +13,8 @@ Built with **React Native (Expo)** and **Supabase**.
 
 <sub>Previews rendered with sample data; names are fictional.</sub>
 
+Screen layouts and navigation flow: [docs/WIREFRAMES.md](docs/WIREFRAMES.md)
+
 
 ## What's New in v4
 - **1024×1024 App Icons & Native Splash Screen Configured:** Includes `assets/images/icon.png` (opaque 1024×1024 PNG for iOS App Store), `assets/images/adaptive-icon.png` (transparent 1024×1024 PNG for Android), and `assets/images/splash-icon.png` wired into `app.json` via `expo-splash-screen`.

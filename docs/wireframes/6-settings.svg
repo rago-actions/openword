@@ -1,0 +1,48 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='670' height='830' viewBox='0 0 670 830'>
+<rect width='100%' height='100%' fill='#fafafa'/>
+<text x='30' y='34' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='bold' fill='#333'>6 · Plan → Settings</text>
+<g transform='translate(30,55)'>
+<rect x='0' y='0' width='360' height='740' rx='28' fill='#fff' stroke='#333' stroke-width='2'/>
+<clipPath id='c'><rect width='360' height='740' rx='28'/></clipPath><g clip-path='url(#c)'>
+<text x='20' y='52' font-family='Helvetica, Arial, sans-serif' font-size='22' fill='#333' font-weight='bold' text-anchor='start'>2027 Reading Plan</text>
+<text x='302' y='52' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333' font-weight='bold' text-anchor='start'>Close</text>
+<rect x='20' y='76' width='320' height='300' rx='10' fill='#fff' stroke='#ccc' stroke-width='1.5'/>
+<text x='36' y='104' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#333' font-weight='bold' text-anchor='start'>Daily Reading Reminder</text>
+<rect x='36' y='118' width='35.6' height='26' rx='13' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<text x='53.8' y='135' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='normal' text-anchor='middle'>Off</text>
+<rect x='77.6' y='118' width='64.4' height='26' rx='13' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<text x='109.8' y='135' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='normal' text-anchor='middle'>6:00 AM</text>
+<rect x='148.0' y='118' width='64.4' height='26' rx='13' fill='#333' stroke='#333' stroke-width='1.5'/>
+<text x='180.2' y='135' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#fff' font-weight='bold' text-anchor='middle'>7:00 AM</text>
+<rect x='218.4' y='118' width='64.4' height='26' rx='13' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<text x='250.60000000000002' y='135' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='normal' text-anchor='middle'>8:30 AM</text>
+<rect x='36' y='152' width='64.4' height='26' rx='13' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<text x='68.2' y='169' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='normal' text-anchor='middle'>8:00 PM</text>
+<rect x='106.4' y='152' width='64.4' height='26' rx='13' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<text x='138.60000000000002' y='169' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='normal' text-anchor='middle'>9:30 PM</text>
+<rect x='36' y='200' width='288' height='42' rx='10' fill='#fff' stroke='#ccc' stroke-width='1.5'/>
+<text x='180.0' y='226.0' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#333' font-weight='bold' text-anchor='middle'>Sign Out</text>
+<rect x='36' y='252' width='288' height='42' rx='10' fill='#fff' stroke='#ccc' stroke-width='1.5'/>
+<text x='180.0' y='278.0' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#333' font-weight='bold' text-anchor='middle'>Privacy Policy</text>
+<rect x='36' y='304' width='288' height='42' rx='10' fill='#fff' stroke='#d33' stroke-width='1.5'/>
+<text x='180' y='330' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#d33' font-weight='bold' text-anchor='middle'>Delete Account</text>
+<line x1='0' y1='680' x2='360' y2='680' stroke='#ccc' stroke-width='1.5'/>
+<rect x='49.0' y='690' width='22' height='18' rx='4' fill='none' stroke='#888' stroke-width='1.5'/>
+<text x='60.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#888' font-weight='normal' text-anchor='middle'>Today</text>
+<rect x='169.0' y='690' width='22' height='18' rx='4' fill='none' stroke='#888' stroke-width='1.5'/>
+<text x='180.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#888' font-weight='normal' text-anchor='middle'>Carecell</text>
+<rect x='289.0' y='690' width='22' height='18' rx='4' fill='#333' stroke='#333' stroke-width='1.5'/>
+<text x='300.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='bold' text-anchor='middle'>Plan</text>
+</g>
+<line x1='354' y1='135' x2='384' y2='135' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='135' r='10' fill='#d33'/>
+<text x='394' y='139' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>1</text>
+<text x='410' y='139' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Reminder is scheduled on the</text>
+<text x='410' y='154' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>phone; no server needed</text>
+<line x1='354' y1='325' x2='384' y2='325' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='325' r='10' fill='#d33'/>
+<text x='394' y='329' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>2</text>
+<text x='410' y='329' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Asks to confirm, then deletes</text>
+<text x='410' y='344' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>all data (and revokes Apple</text>
+<text x='410' y='359' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>sign-in)</text>
+</g></svg>

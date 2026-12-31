@@ -87,6 +87,7 @@ Then test on a real phone:
 | `npm run doctor` | Expo SDK / dependency health check |
 | `npm run check` | Everything required before a PR |
 | `npm run build:dev:android` / `build:dev:ios` | Build a dev app with EAS |
+| `npm run wireframes` | Regenerate `docs/wireframes/*.svg` after editing `scripts/wireframes.py` (needs Python 3) |
 
 ## Code style
 

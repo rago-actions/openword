@@ -1,0 +1,50 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='670' height='830' viewBox='0 0 670 830'>
+<rect width='100%' height='100%' fill='#fafafa'/>
+<text x='30' y='34' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='bold' fill='#333'>2 · Today</text>
+<g transform='translate(30,55)'>
+<rect x='0' y='0' width='360' height='740' rx='28' fill='#fff' stroke='#333' stroke-width='2'/>
+<clipPath id='c'><rect width='360' height='740' rx='28'/></clipPath><g clip-path='url(#c)'>
+<rect x='110' y='70' width='140' height='34' rx='17' fill='#f2f2f2' stroke='#f2f2f2' stroke-width='1.5'/>
+<rect x='113' y='73' width='66' height='28' rx='14' fill='#fff' stroke='#fff' stroke-width='1.5'/>
+<text x='146' y='92' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333' font-weight='bold' text-anchor='middle'>Today</text>
+<text x='214' y='92' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#888' font-weight='normal' text-anchor='middle'>Yesterday</text>
+<text x='180' y='140' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#888' font-weight='bold' text-anchor='middle'>JAN 1 · 2027</text>
+<text x='180' y='166' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#333' font-weight='normal' text-anchor='middle'>Open your Bible to</text>
+<rect x='24' y='186' width='312' height='130' rx='10' fill='#fff' stroke='#ccc' stroke-width='1.5'/>
+<text x='180' y='252' font-family='Helvetica, Arial, sans-serif' font-size='32' fill='#333' font-weight='bold' text-anchor='middle'>Gen. 1-3</text>
+<text x='180' y='284' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#888' font-weight='normal' text-anchor='middle'>Read from your physical Bible, then check in below.</text>
+<rect x='24' y='334' width='312' height='44' rx='10' fill='#fff' stroke='#ccc' stroke-width='1.5'/>
+<text x='40' y='361' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#888' font-weight='normal' text-anchor='start'>Optional 1-sentence reflection...</text>
+<rect x='24' y='394' width='312' height='50' rx='10' fill='#333' stroke='#333' stroke-width='1.5'/>
+<text x='180.0' y='424.0' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#fff' font-weight='bold' text-anchor='middle'>Mark as Read</text>
+<text x='180' y='474' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#888' font-weight='normal' text-anchor='middle'>12 of 365 days completed · 12-day streak</text>
+<line x1='0' y1='680' x2='360' y2='680' stroke='#ccc' stroke-width='1.5'/>
+<rect x='49.0' y='690' width='22' height='18' rx='4' fill='#333' stroke='#333' stroke-width='1.5'/>
+<text x='60.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#333' font-weight='bold' text-anchor='middle'>Today</text>
+<rect x='169.0' y='690' width='22' height='18' rx='4' fill='none' stroke='#888' stroke-width='1.5'/>
+<text x='180.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#888' font-weight='normal' text-anchor='middle'>Carecell</text>
+<rect x='289.0' y='690' width='22' height='18' rx='4' fill='none' stroke='#888' stroke-width='1.5'/>
+<text x='300.0' y='722' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#888' font-weight='normal' text-anchor='middle'>Plan</text>
+</g>
+<line x1='354' y1='87' x2='384' y2='87' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='87' r='10' fill='#d33'/>
+<text x='394' y='91' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>1</text>
+<text x='410' y='91' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Switch to check in for</text>
+<text x='410' y='106' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>yesterday if you missed it</text>
+<line x1='354' y1='251' x2='384' y2='251' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='251' r='10' fill='#d33'/>
+<text x='394' y='255' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>2</text>
+<text x='410' y='255' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Today's passage from the</text>
+<text x='410' y='270' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>yearly plan (no Bible text in</text>
+<text x='410' y='285' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>the app)</text>
+<line x1='354' y1='356' x2='384' y2='356' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='356' r='10' fill='#d33'/>
+<text x='394' y='360' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>3</text>
+<text x='410' y='360' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Max 140 chars, shown to your</text>
+<text x='410' y='375' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Carecell</text>
+<line x1='354' y1='419' x2='384' y2='419' stroke='#d33' stroke-width='1' stroke-dasharray='3 3'/>
+<circle cx='394' cy='419' r='10' fill='#d33'/>
+<text x='394' y='423' font-family='Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' fill='#fff' text-anchor='middle'>4</text>
+<text x='410' y='423' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Works offline: queued and</text>
+<text x='410' y='438' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>synced when back online</text>
+</g></svg>

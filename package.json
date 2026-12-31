@@ -15,7 +15,8 @@
     "bundle": "expo export --platform android --output-dir dist",
     "check": "npm run typecheck && npm run doctor && npm run bundle",
     "build:dev:android": "npx eas-cli build --profile development --platform android",
-    "build:dev:ios": "npx eas-cli build --profile development --platform ios"
+    "build:dev:ios": "npx eas-cli build --profile development --platform ios",
+    "wireframes": "python3 -I scripts/wireframes.py docs/wireframes"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",
